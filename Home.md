@@ -22,7 +22,7 @@ Currently there are 2 methods that can be called from `SPBClient()`
 
     _example_:
     ```
-    from spamprotection.sync import SPBClient()
+    from spamprotection.sync import SPBClient
 
     client = SPBClient()
     status = client.check_blacklist("DeprecatedUser")
@@ -38,7 +38,7 @@ Currently there are 2 methods that can be called from `SPBClient()`
 
     _example__:
     ```
-    from spamprotection.sync import SPBClient()
+    from spamprotection.sync import SPBClient
 
     client = SPBClient()
     status = client.raw_output("DeprecatedUser")
