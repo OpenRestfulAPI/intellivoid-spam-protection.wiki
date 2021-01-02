@@ -60,6 +60,6 @@ For those who wants to contribute or Develop the wrapper follow the instructions
 
 - Installation of `python3.6` or `python3.8`
 - Installation of `make`: `sudo apt install make`
-- clone the github repository and switch to dev branch: `git clone https://github.com/pokurt/intellivoid-spam-protection && cd intellivoid-spam-protection && git checkout dev`
+- clone the github repository and switch to dev branch: `git clone https://github.com/OpenRestfulAPI/intellivoid-spam-protection && cd intellivoid-spam-protection && git checkout dev`
 - setup a virtualenv and install requirements: `pip install requirements_dev.txt`
 - 🎉 Finally you can test the changes in examples folder :D
