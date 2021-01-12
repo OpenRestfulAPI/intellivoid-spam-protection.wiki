@@ -1,6 +1,6 @@
 # 🎉 Welcome to the unofficial intellivoid-spam-protection wiki!
 
-This library handles All Requests done to https://api.intellivoid.net/spamprotection/v1/lookup. To understand how this is meant to be used, please see read the following Documentation
+This library handles All Requests done to https://api.intellivoid.net/spamprotection/v1/lookup. To understand how this is meant to be used, please read the following Documentation
 
 ## ✨ Getting Started
 - Installing the library:
@@ -22,7 +22,7 @@ Currently there are 2 methods that can be called from `SPBClient()`
 
     _example_:
     ```
-    from spamprotection.sync import SPBClient()
+    from spamprotection.sync import SPBClient
 
     client = SPBClient()
     status = client.check_blacklist("DeprecatedUser")
